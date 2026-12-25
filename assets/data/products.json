@@ -1,0 +1,26 @@
+[
+  {"id":1,"discount":15,"title":"گوشی موبایل نووا ۱۲ ظرفیت ۲۵۶ گیگابایت","price":21900000,"description":"گوشی با نمایشگر ۶٫۶ اینچی، باتری ۵۰۰۰ میلی‌آمپرساعتی و شارژ سریع.","category":"موبایل","image":"https://picsum.photos/seed/bazarche1/600/600","rating":{"rate":4.6,"count":312}},
+  {"id":2,"title":"گوشی موبایل اوریون ۸ ظرفیت ۱۲۸ گیگابایت","price":12500000,"description":"گوشی اقتصادی مناسب استفاده‌ی روزمره با دوربین دوگانه.","category":"موبایل","image":"https://picsum.photos/seed/bazarche2/600/600","rating":{"rate":4.2,"count":198}},
+  {"id":3,"discount":10,"title":"گوشی موبایل زِنیت پرو ظرفیت ۵۱۲ گیگابایت","price":38700000,"description":"پرچمدار با دوربین سه‌گانه و نمایشگر ۱۲۰ هرتز.","category":"موبایل","image":"https://picsum.photos/seed/bazarche3/600/600","rating":{"rate":4.8,"count":145}},
+  {"id":4,"title":"گوشی موبایل لیو ۵ ظرفیت ۶۴ گیگابایت","price":6900000,"description":"گوشی ورودی با باتری پرظرفیت.","category":"موبایل","image":"https://picsum.photos/seed/bazarche4/600/600","rating":{"rate":3.9,"count":87}},
+
+  {"id":5,"discount":12,"title":"لپ‌تاپ ۱۵.۶ اینچی مدل آلفا ۱۵ رم ۱۶ گیگابایت","price":42500000,"description":"مناسب کارهای اداری و برنامه‌نویسی، حافظه‌ی SSD با ظرفیت ۵۱۲ گیگابایت.","category":"لپ‌تاپ","image":"https://picsum.photos/seed/bazarche5/600/600","rating":{"rate":4.5,"count":264}},
+  {"id":6,"discount":8,"title":"لپ‌تاپ گیمینگ مدل تایتان رم ۳۲ گیگابایت","price":98000000,"description":"لپ‌تاپ گیمینگ با کارت گرافیک مجزا و نمایشگر ۱۶۵ هرتز.","category":"لپ‌تاپ","image":"https://picsum.photos/seed/bazarche6/600/600","rating":{"rate":4.7,"count":96}},
+  {"id":7,"title":"لپ‌تاپ سبک ۱۴ اینچی مدل ایرو رم ۸ گیگابایت","price":29900000,"description":"وزن کم و باتری مناسب برای دانشجویان.","category":"لپ‌تاپ","image":"https://picsum.photos/seed/bazarche7/600/600","rating":{"rate":4.1,"count":178}},
+  {"id":8,"title":"تبلت ۱۰ اینچی مدل تب‌لایت ظرفیت ۱۲۸ گیگابایت","price":11800000,"description":"تبلت مناسب مطالعه و تماشای فیلم.","category":"لپ‌تاپ","image":"https://picsum.photos/seed/bazarche8/600/600","rating":{"rate":4.0,"count":132}},
+
+  {"id":9,"discount":20,"title":"جاروبرقی سطلی مدل پاک‌ساز ۲۱۰۰ وات","price":8400000,"description":"موتور قدرتمند با فیلتر قابل شستشو.","category":"لوازم خانگی","image":"https://picsum.photos/seed/bazarche9/600/600","rating":{"rate":4.3,"count":221}},
+  {"id":10,"title":"قهوه‌ساز مدل آروما ۱۰ فنجانی","price":5200000,"description":"قهوه‌ساز با قابلیت نگهداری دما و زمان‌سنج.","category":"لوازم خانگی","image":"https://picsum.photos/seed/bazarche10/600/600","rating":{"rate":4.4,"count":154}},
+  {"id":11,"discount":25,"title":"سرخ‌کن بدون روغن مدل فرایت ۵ لیتری","price":7600000,"description":"پخت سالم‌تر با مصرف روغن بسیار کم.","category":"لوازم خانگی","image":"https://picsum.photos/seed/bazarche11/600/600","rating":{"rate":4.6,"count":410}},
+  {"id":12,"title":"مخلوط‌کن مدل بلندر پلاس ۱۰۰۰ وات","price":3900000,"description":"کاسه‌ی شیشه‌ای با چهار تیغه‌ی استیل.","category":"لوازم خانگی","image":"https://picsum.photos/seed/bazarche12/600/600","rating":{"rate":3.8,"count":76}},
+
+  {"id":13,"title":"پیراهن مردانه نخی مدل کلاسیک","price":1450000,"description":"پارچه‌ی نخی، مناسب فصل بهار و تابستان.","category":"پوشاک","image":"https://picsum.photos/seed/bazarche13/600/600","rating":{"rate":4.2,"count":302}},
+  {"id":14,"title":"مانتو زنانه مدل ماهور","price":2850000,"description":"دوخت مرغوب با پارچه‌ی فاستونی.","category":"پوشاک","image":"https://picsum.photos/seed/bazarche14/600/600","rating":{"rate":4.4,"count":189}},
+  {"id":15,"discount":18,"title":"کفش اسپرت مردانه مدل رانر","price":3300000,"description":"زیره‌ی طبی و رویه‌ی توری برای تهویه‌ی بهتر.","category":"پوشاک","image":"https://picsum.photos/seed/bazarche15/600/600","rating":{"rate":4.5,"count":267}},
+  {"id":16,"title":"هودی بچگانه مدل آسمان","price":980000,"description":"پارچه‌ی پنبه‌ای نرم با کلاه.","category":"پوشاک","image":"https://picsum.photos/seed/bazarche16/600/600","rating":{"rate":4.0,"count":64}},
+
+  {"id":17,"discount":30,"title":"هدفون بی‌سیم مدل ساوند ۳","price":2700000,"description":"اتصال بلوتوث با ۳۰ ساعت پخش پیوسته.","category":"لوازم جانبی","image":"https://picsum.photos/seed/bazarche17/600/600","rating":{"rate":4.3,"count":340}},
+  {"id":18,"title":"پاور بانک ۲۰۰۰۰ میلی‌آمپرساعت مدل شارژیار","price":1650000,"description":"دو خروجی USB و یک ورودی Type-C.","category":"لوازم جانبی","image":"https://picsum.photos/seed/bazarche18/600/600","rating":{"rate":4.1,"count":225}},
+  {"id":19,"discount":15,"title":"ساعت هوشمند مدل واچ‌فیت","price":4900000,"description":"پایش ضربان قلب و ردیابی فعالیت ورزشی.","category":"لوازم جانبی","image":"https://picsum.photos/seed/bazarche19/600/600","rating":{"rate":4.0,"count":118}},
+  {"id":20,"title":"کیبورد مکانیکی مدل کی‌مستر","price":3100000,"description":"سوییچ مکانیکی با نورپردازی RGB.","category":"لوازم جانبی","image":"https://picsum.photos/seed/bazarche20/600/600","rating":{"rate":4.6,"count":93}}
+]
